@@ -1,0 +1,25 @@
+header {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  justify-content: space-between;
+  align-items: center;
+}
+
+a {
+  text-decoration: none;
+  
+  padding: 5px;
+  margin: 5px;
+  width: 70px;
+
+  background-color: aqua;
+}
+
+.menuBouton {
+  width: 35vw;
+
+  display: flex;
+  justify-content: space-between;
+
+}
