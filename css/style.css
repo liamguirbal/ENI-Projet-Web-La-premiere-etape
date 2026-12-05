@@ -1,3 +1,9 @@
+* {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+/* -------------------------------------------------------------------------
+Section Générale
+-------------------------------------------------------------------------*/
 header {
   display: flex;
   flex-direction: row;
@@ -6,20 +12,78 @@ header {
   align-items: center;
 }
 
-a {
-  text-decoration: none;
-  
+.linkToPage{
+  text-decoration: bold;
+
   padding: 5px;
   margin: 5px;
-  width: 70px;
+  width: 80px;
+  border: 1px solid black;
+  border-radius: 5px;
 
-  background-color: aqua;
 }
 
 .menuBouton {
-  width: 35vw;
-
+  max-width: 35vw;
+  min-width: 20vw;
   display: flex;
   justify-content: space-between;
+}
 
+.titleAndSettings {
+  display: flex;
+  justify-content: space-between;
+}
+
+#affichageFieldset {
+text-decoration: none;
+border: 0;
+}
+
+thead {
+  background-color: rgb(184, 184, 184);
+  text-align: left;
+  
+
+}
+tbody{
+  background-color: rgb(224, 224, 224);
+
+}
+
+.tableauEtudiants {
+  width: 80vw;
+  border: 2px solid black;
+}
+
+.titreSectionCentre {
+  text-align: center;
+  margin-top: 70px;
+}
+/* -------------------------------------------------------------------------
+Page Informations
+-------------------------------------------------------------------------*/
+
+.sousTitre > p {
+text-align: center;
+}
+
+.informationsBlocks {
+  display: flex;
+  justify-content: center;
+  
+
+}
+
+.blockText {
+
+  
+  padding: 5px;
+  border: 2px solid black;
+}
+
+.block {
+  width: 35vw;
+  margin: 10px;
+  
 }

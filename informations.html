@@ -4,33 +4,54 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Promo ENI Informations</title>
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
+    <!-- Header partagé par toutes les pages -->
     <header>
-      <label for="logoENI"></label>
-      <img
-        src=".\Ressources\logo.png"
-        alt="Logo de l'ENI"
-        id="logoENI"
-      />
-     
+      <img src="./Ressources/logo.png" alt="Logo de l'ENI" id="logoENI" />
       <h1 id="titrePrincipal">Promo XXXXXXX</h1>
-      <div class="menuBouton">
-        <label for="acceuilBouton"></label>
-        <a href="index.html " id="acceuilBouton">Accueil</a>
-
-        <label for="preferencesBouton"></label>
-        <a href="preferences.html" id="preferencesBouton">Préférences</a>
-
-         <label for="carteBouton"></label>
-         <a href="carte.html" id="carteBouton">Carte</a>
-
-         <label for="infoBouton"></label>
-         <a href="informations.html" id="infoBouton">Informations</a>
-      </div>
-
-      <h2 id="infoTitle">Informations Générales</h2>
-
+      <nav aria-label="Menu de navigation principal" id="navMenu">
+        <div class="menuBouton">
+          <a class="linkToPage" href="index.html" id="acceuilBouton">Accueil</a>
+          <a class="linkToPage" href="preferences.html" id="preferencesBouton"
+            >Préférences</a
+          >
+          <a class="linkToPage" href="carte.html" id="carteBouton">Carte</a>
+          <a class="linkToPage" href="informations.html" id="infoBouton"
+            >Informations</a
+          >
+        </div>
+      </nav>
     </header>
+    <main>
+      <h2 class="titreSectionCentre">INFORMATIONS GENERALES</h2>
+      <article class="sousTitre">
+        <p>Formation du xx/xx/xxxx au xx/xx/xxxx</p>
+        <!--Surement moyen de rajouter une valeur mouvante-->
+        <p>Nombre d'apprenants: xx</p>
+      </article>
+
+      <div class="informationsBlocks">
+        <!--Bloc sur la description-->
+        <article class="block" class="informationsDescription">
+          <p>Description</p>
+          <p class="blockText">
+            Forgée de fer et de détermination, la promotion DWWM 092026 est là.
+            Sans jamais poser genou à terre ni courber l'échine, nous marchons
+            d'un pas sûr et calculé sur le sentier des algorithmes.
+          </p>
+        </article>
+        <!--Bloc sur la description-->
+        <article class="block" class="informationsLiensUtiles">
+          <p>Description</p>
+          <p class="blockText">
+            Forgée de fer et de détermination, la promotion DWWM 092026 est là.
+            Sans jamais poser genou à terre ni courber l'échine, nous marchons
+            d'un pas sûr et calculé sur le sentier des algorithmes.
+          </p>
+        </article>
+      </div>
+    </main>
   </body>
 </html>

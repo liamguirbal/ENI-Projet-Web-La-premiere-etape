@@ -4,57 +4,59 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Promo ENI</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
+    <!-- Header partagé par toutes les pages -->
     <header>
       <img src="./Ressources/logo.png" alt="Logo de l'ENI" id="logoENI" />
       <h1 id="titrePrincipal">Promo XXXXXXX</h1>
       <nav aria-label="Menu de navigation principal" id="navMenu">
         <div class="menuBouton">
-          <a href="index.html" id="acceuilBouton">Accueil</a>
-          <a href="preferences.html" id="preferencesBouton">Préférences</a>
-          <a href="carte.html" id="carteBouton">Carte</a>
-          <a href="informations.html" id="infoBouton">Informations</a>
+          <a class="linkToPage" href="index.html" id="acceuilBouton">Accueil</a>
+          <a class="linkToPage" href="preferences.html" id="preferencesBouton">Préférences</a>
+          <a class="linkToPage" href="carte.html" id="carteBouton">Carte</a>
+          <a class="linkToPage" href="informations.html" id="infoBouton">Informations</a>
         </div>
       </nav>
     </header>
-<main>
-<h2 id="titreListeDesApprenants">Liste des Apprenants</h2>
-    <fieldset>
-      <legend>Type d'affichage</legend>
-      <input
-        type="radio"
-        id="liste"
-        name="DisplayMode"
-        value="liste"
-        checked
-      />
-      <label for="liste">Liste</label>
+    <main>
+      <article class="titleAndSettings">
+        <h2 class="titreSection">Liste des Apprenants</h2>
+        <fieldset id="affichageFieldset">
+          <legend>Type d'affichage</legend>
+          <input
+            type="radio"
+            id="liste"
+            name="DisplayMode"
+            value="liste"
+            checked
+          />
+          <label for="liste">Liste</label>
 
-      <input type="radio" id="cartes" name="DisplayMode" value="cartes" />
-      <label for="cartes">Cartes</label>
-    </fieldset>
+          <input type="radio" id="cartes" name="DisplayMode" value="cartes" />
+          <label for="cartes">Cartes</label>
+        </fieldset>
+      </article>
 
-    <table>
-      <thead>
-        <tr>
-          <th>Nom</th>
-          <th>Prénom</th>
-          <th>Ville</th>
-          <th></th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Lorem</td>
-          <td>Lorem</td>
-          <td>Lorem</td>
-          <td><a href="link">Détail</a></td>
-        </tr>
-      </tbody>
-    </table>
-</main>
-    
+      <table class="tableauEtudiants">
+        <thead>
+          <tr>
+            <th>Nom</th>
+            <th>Prénom</th>
+            <th>Ville</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Lorem</td>
+            <td>Lorem</td>
+            <td>Lorem</td>
+            <td><a href="link">Détail</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
   </body>
 </html>
