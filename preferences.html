@@ -3,34 +3,61 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Promo ENI Préférences</title>
+    <title>Promo ENI Informations</title>
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
+    <!-- Header partagé par toutes les pages -->
     <header>
-      <label for="logoENI"></label>
-      <img
-        src=".\Ressources\logo.png"
-        alt="Logo de l'ENI"
-        id="logoENI"
-      />
-     
+      <img src="./Ressources/logo.png" alt="Logo de l'ENI" id="logoENI" />
       <h1 id="titrePrincipal">Promo XXXXXXX</h1>
-      <div class="menuBouton">
-        <label for="acceuilBouton"></label>
-        <a href="index.html " id="acceuilBouton">Accueil</a>
-
-        <label for="preferencesBouton"></label>
-        <a href="preferences.html" id="preferencesBouton">Préférences</a>
-
-         <label for="carteBouton"></label>
-         <a href="carte.html" id="carteBouton">Carte</a>
-
-         <label for="infoBouton"></label>
-         <a href="informations.html" id="infoBouton">Informations</a>
-      </div>
-
-      <h2 class="titreSection">Préférences du site</h2>
-
+      <nav aria-label="Menu de navigation principal" id="navMenu">
+        <div class="menuBouton">
+          <a class="linkToPage" href="index.html" id="acceuilBouton">Accueil</a>
+          <a class="linkToPage" href="preferences.html" id="preferencesBouton"
+            >Préférences</a
+          >
+          <a class="linkToPage" href="carte.html" id="carteBouton">Carte</a>
+          <a class="linkToPage" href="informations.html" id="infoBouton"
+            >Informations</a
+          >
+        </div>
+      </nav>
     </header>
+    <main>
+      <h2 class="titreSectionCentre">Préférences du Site</h2>
+
+      <article class="settingsBloc">
+        <div class="setting">
+          <label for="siteTheme">Thème du thème</label>
+          <select id="siteTheme" name="siteTheme">
+            <option value="dark">Sombre</option>
+            <option value="light">Clair</option>
+          </select>
+        </div>
+
+        <fieldset id="affichageFieldset">
+          <legend>Type d'affichage</legend>
+          <input
+            type="radio"
+            id="liste"
+            name="DisplayMode"
+            value="liste"
+            checked
+          />
+          <label for="liste">Liste</label>
+
+          <input type="radio" id="cartes" name="DisplayMode" value="cartes" />
+          <label for="cartes">Cartes</label>
+        </fieldset>
+        <div class="setting"></div>
+      </article>
+    </main>
+
+    <footer class="informationsFooter">
+      <a class="linkToPage" href="index.html" id="informationsAcceuilBouton"
+        >Retour à la page d'acceuil</a
+      >
+    </footer>
   </body>
 </html>

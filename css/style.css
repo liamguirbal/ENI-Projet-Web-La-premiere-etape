@@ -83,7 +83,22 @@ text-align: center;
 }
 
 .block {
-  width: 35vw;
+  width: 40vw;
   margin: 10px;
   
 }
+
+.informationsFooter {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+#informationsAcceuilBouton {
+  width: 200px;
+}
+
+/* -------------------------------------------------------------------------
+Page Préféences
+-------------------------------------------------------------------------*/ 
+
