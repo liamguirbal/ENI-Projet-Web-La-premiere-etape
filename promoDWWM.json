@@ -1,0 +1,41 @@
+{
+  "apprenants" : [
+    {
+      "id" : 1,
+      "nom" : "GUIRBAL",
+      "prenom" : "Liam",
+      "ville" : "Lunéville",
+      "avatar" : "",
+      "anecdotes" : "Est écrivain depuis bientot 5 ans !",
+      "coordonnees": {
+        "latitude" : "48.5931",
+        "longitude" : "6.4981"
+      }
+      
+    },
+    {
+      "id" : 2,
+      "nom" : "ABOUDAIFANE",
+      "prenom" : "Driss",
+      "ville": "INCONNU",
+      "avatar" : "",
+      "anecdotes" : "INCONNU",
+      "coordonnees": {
+        "latitude" : "INCONNU",
+        "longitude" : "INCONNU"
+      }
+    }, 
+    {
+      "id" : 3,
+      "nom" : "VIOLA",
+      "prenom" : "Antonietta",
+      "ville": "INCONNU",
+      "avatar" : "",
+      "anecdotes" : "INCONNU",
+      "coordonnees": {
+        "latitude" : "INCONNU",
+        "longitude" : "INCONNU"
+      }
+    }
+  ]
+}

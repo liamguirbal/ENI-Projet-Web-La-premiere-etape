@@ -22,7 +22,7 @@ function init() {
 
 //------------------Enregistrements des Préférences------------------
 form.addEventListener("submit", (event) => {
-  event.preventDefault();
+  event.preventDefault(); //PreventDefault empeche le rechargement de la page, ce qui est le fonctionnement de base d'un bouton type submit.
   const theme = themeSelect.value;
   const displayMode = document.querySelector('input[name="DisplayMode"]:checked').value;
 
@@ -34,3 +34,4 @@ form.addEventListener("submit", (event) => {
 //L'IA m'a aidé pour optimisé le code. Je n'arrivait pas faire que les boutons radios se cochaient de la dernière valeur facilement. Il m'a généré cet argument 
 
 //const radio = document.querySelector(`input[name="DisplayMode"][value="${savedDisplayMode}"]`);
+
