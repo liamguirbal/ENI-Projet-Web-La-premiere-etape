@@ -1,10 +1,11 @@
-const boutonPreferences = document.getElementById("saveParameters");
-const themeSetting = document.getElementById()
+//----------------Enregistrements des Préférences------------------
+const form = document.getElementById("preferencesForm");
 
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const theme = document.getElementById("siteTheme").value;
+  const displayMode = document.querySelector('input[name="DisplayMode"]:checked').value;
 
-// Enregistrements des Paramètres dans le Stockage Local.
-boutonPreferences.addEventListener("click", () => {
-  localStorage.setItem()
-
-  alert("Parametres Sauvegardés");
-})
+  localStorage.setItem("siteTheme", theme);
+  localStorage.setItem("displayMode", displayMode);
+});
