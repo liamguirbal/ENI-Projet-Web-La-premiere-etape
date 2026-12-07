@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Promo ENI</title>
     <link rel="stylesheet" href="css/style.css" />
+    <script src="js/profil.js" type="module"></script>
   </head>
   <body>
     <!-- Header partagé par toutes les pages -->
@@ -13,10 +14,16 @@
       <h1 id="titrePrincipal">Promo XXXXXXX</h1>
       <nav aria-label="Menu de navigation principal" id="navMenu">
         <div class="menuBouton">
-          <a class="boutonClasse" href="index.html" id="acceuilBouton">Accueil</a>
-          <a class="boutonClasse" href="preferences.html" id="preferencesBouton">Préférences</a>
+          <a class="boutonClasse" href="index.html" id="acceuilBouton"
+            >Accueil</a
+          >
+          <a class="boutonClasse" href="preferences.html" id="preferencesBouton"
+            >Préférences</a
+          >
           <a class="boutonClasse" href="carte.html" id="carteBouton">Carte</a>
-          <a class="boutonClasse" href="informations.html" id="infoBouton">Informations</a>
+          <a class="boutonClasse" href="informations.html" id="infoBouton"
+            >Informations</a
+          >
         </div>
       </nav>
     </header>
@@ -48,13 +55,8 @@
             <th></th>
           </tr>
         </thead>
-        <tbody>
-          <tr>
-            <td>Lorem</td>
-            <td>Lorem</td>
-            <td>Lorem</td>
-            <td><a href="link">Détail</a></td>
-          </tr>
+        <tbody id="corpsDeTableau">
+          <!-- TOUT LE TABLEAU SE MET ICI grace a profil.js-->
         </tbody>
       </table>
     </main>
