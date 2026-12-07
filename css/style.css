@@ -12,14 +12,17 @@ header {
   align-items: center;
 }
 
-.linkToPage{
-  text-decoration: bold;
+.boutonClasse{
+  
 
   padding: 5px;
   margin: 5px;
   width: 80px;
   border: 1px solid black;
   border-radius: 5px;
+  background-color: white;
+  color: black;
+  text-decoration: dashed none;
 
 }
 
@@ -75,9 +78,8 @@ text-align: center;
 
 }
 
+/*Affichage en bloc */
 .blockText {
-
-  
   padding: 5px;
   border: 2px solid black;
 }
@@ -102,3 +104,26 @@ text-align: center;
 Page Préféences
 -------------------------------------------------------------------------*/ 
 
+/* Utilisation de L'IA pour m'aider dans cette partie. Je n'arrivait pas a centrer correctement le bloc. Je me suis emmelé les pinceaux avec le Display */
+.blockUnique {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 60vw;
+  margin: 0 auto; 
+  padding: 1rem;
+  border: 2px solid black; 
+}
+
+.themeSetting,
+#displaySettingsInParameters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 1rem; /* Espace propre entre les deux lignes */
+}
+
+#saveParameters {
+
+}

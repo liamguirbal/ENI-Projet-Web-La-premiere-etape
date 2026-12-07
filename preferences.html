@@ -3,8 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Promo ENI Informations</title>
+    <title>Promo ENI Préférences</title>
     <link rel="stylesheet" href="css/style.css" />
+    <script src="js/preferences.js" type="module"></script>
   </head>
   <body>
     <!-- Header partagé par toutes les pages -->
@@ -13,12 +14,12 @@
       <h1 id="titrePrincipal">Promo XXXXXXX</h1>
       <nav aria-label="Menu de navigation principal" id="navMenu">
         <div class="menuBouton">
-          <a class="linkToPage" href="index.html" id="acceuilBouton">Accueil</a>
-          <a class="linkToPage" href="preferences.html" id="preferencesBouton"
+          <a class="boutonClasse" href="index.html" id="acceuilBouton">Accueil</a>
+          <a class="boutonClasse" href="preferences.html" id="preferencesBouton"
             >Préférences</a
           >
-          <a class="linkToPage" href="carte.html" id="carteBouton">Carte</a>
-          <a class="linkToPage" href="informations.html" id="infoBouton"
+          <a class="boutonClasse" href="carte.html" id="carteBouton">Carte</a>
+          <a class="boutonClasse" href="informations.html" id="infoBouton"
             >Informations</a
           >
         </div>
@@ -26,38 +27,59 @@
     </header>
     <main>
       <h2 class="titreSectionCentre">Préférences du Site</h2>
+      <!-- FORMULAIRE ---------------------------------------------------------------------------->
+      <form id="preferencesForm">
+        <div class="blockUnique">
+          <article class="blocText">
+            <div class="themeSetting">
+              <label for="siteTheme">Thème du thème</label>
+              <select id="siteTheme" name="siteTheme">
+                <option value="dark">Sombre</option>
+                <option value="light">Clair</option>
+              </select>
+            </div>
 
-      <article class="settingsBloc">
-        <div class="setting">
-          <label for="siteTheme">Thème du thème</label>
-          <select id="siteTheme" name="siteTheme">
-            <option value="dark">Sombre</option>
-            <option value="light">Clair</option>
-          </select>
+            <div
+              class="themeSetting"
+              role="radiogroup"
+              aria-labelledby="labelAffichage"
+            >
+              <span id="labelAffichage">Type d'affichage</span>
+
+              <div class="radioGroup">
+                <input
+                  type="radio"
+                  id="liste"
+                  name="DisplayMode"
+                  value="liste"
+                  checked
+                />
+                <label for="liste">Liste</label>
+
+                <input
+                  type="radio"
+                  id="cartes"
+                  name="DisplayMode"
+                  value="cartes"
+                />
+                <label for="cartes">Cartes</label>
+              </div>
+            </div>
+
+            <div class="setting"></div>
+          </article>
         </div>
+        <footer class="informationsFooter">
+          <button type="submit" id="saveParameters" class="boutonClasse">Enregistrer</button>
 
-        <fieldset id="affichageFieldset">
-          <legend>Type d'affichage</legend>
-          <input
-            type="radio"
-            id="liste"
-            name="DisplayMode"
-            value="liste"
-            checked
-          />
-          <label for="liste">Liste</label>
-
-          <input type="radio" id="cartes" name="DisplayMode" value="cartes" />
-          <label for="cartes">Cartes</label>
-        </fieldset>
-        <div class="setting"></div>
-      </article>
+          <a class="boutonClasse" href="index.html" id="informationsAcceuilBouton"
+            >Retour à la page d'acceuil</a
+          >
+          
+        </footer>
+      </form>
+      <!--FIN DU FORMULAIRE ---------------------------------------------------------------------->
     </main>
-
-    <footer class="informationsFooter">
-      <a class="linkToPage" href="index.html" id="informationsAcceuilBouton"
-        >Retour à la page d'acceuil</a
-      >
-    </footer>
   </body>
+  
 </html>
