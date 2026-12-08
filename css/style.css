@@ -13,8 +13,6 @@ header {
 }
 
 .boutonClasse{
-  
-
   padding: 5px;
   margin: 5px;
   width: 80px;
@@ -63,6 +61,30 @@ tbody{
   text-align: center;
   margin-top: 70px;
 }
+
+/* -------------------------------------------------------------------------
+Affichage des Cartes et des Listes
+----------------------------------------------------------------------------*/
+
+/* Section des Cartes */
+.styleDesCartes {
+  display: flex;
+  flex-direction: row;
+}
+/* Section de l'intérieur des cartes */
+.styleDesCartes div {
+  background-color: rgb(213, 236, 255);
+  margin: 20px;
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  border: 3px solid black;
+  border-radius: 15px;
+}
+
+
 /* -------------------------------------------------------------------------
 Page Informations
 -------------------------------------------------------------------------*/
@@ -126,4 +148,12 @@ Page Préféences
 
 #saveParameters {
 
+}
+
+/* -------------------------------------------------------------------------
+Section Bonus de Modificateurs
+-------------------------------------------------------------------------*/ 
+
+.hidden {
+  display: none;
 }

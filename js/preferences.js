@@ -3,22 +3,9 @@ const form = document.getElementById("preferencesForm");
 const themeSelect = document.getElementById("siteTheme");
 
 //----------------A l'ouverture de la page-------------------------
-window.onload = init;
+import { init } from "../js/storage.js";
 
-function init() {
-  const savedTheme = localStorage.getItem("siteTheme");
-  if (savedTheme) {
-    themeSelect.value = savedTheme;
-  }
-
-  const savedDisplayMode = localStorage.getItem("displayMode");
-  if (savedDisplayMode) {
-    const radio = document.querySelector(`input[name="DisplayMode"][value="${savedDisplayMode}"]`);
-    if (radio) {
-      radio.checked = true;
-    }
-  }
-}
+init();
 
 //------------------Enregistrements des Préférences------------------
 form.addEventListener("submit", (event) => {
