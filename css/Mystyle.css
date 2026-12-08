@@ -1,9 +1,43 @@
+@charset "UTF-8";
 * {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
+
+/*-------------------------------------------------------------------------
+Variable
+-------------------------------------------------------------------------*/
+/* Mode Jour (La description des couleurs a été généré a l'aide de L'IA. LEs couleurs viennent du Site https://coolors.co/ */
+:root {
+  --backgroundColor: #F4F7FA;
+  --cardAndButtonBackground: #FFFFFF;
+  --cardAndButtonBackgroundSlightlyLighter: #E3EEF8;
+  --letterColor: #14243E;
+  --borderColor: #C5D3E0;
+  --accentColor: #00A8B5;
+}
+
+/* Mode Nuit  */
+body.dark-mode {
+  --backgroundColor: #0B132B;
+  --cardAndButtonBackground: #1C2541;
+  --cardAndButtonBackgroundSlightlyLighter: #2B3A67;
+  --letterColor: #E6EDF3;
+  --borderColor: #3A506B;
+  --accentColor: #38BDF8;
+}
+
+/*
+-------------------------------------------------------------------------
+Mixins (Les blocs Réutilisable)
+-------------------------------------------------------------------------*/
 /* -------------------------------------------------------------------------
 Section Générale
 -------------------------------------------------------------------------*/
+body {
+  background-color: var(--backgroundColor);
+  color: var(--letterColor);
+}
+
 header {
   display: flex;
   flex-direction: row;
@@ -12,16 +46,14 @@ header {
   align-items: center;
 }
 
-.boutonClasse{
+.boutonClasse {
   padding: 5px;
   margin: 5px;
   width: 80px;
-  border: 1px solid black;
   border-radius: 5px;
-  background-color: white;
-  color: black;
-  text-decoration: dashed none;
-
+  background-color: var(--cardAndButtonBackground);
+  color: var(--letterColor);
+  text-decoration: none;
 }
 
 .menuBouton {
@@ -37,24 +69,22 @@ header {
 }
 
 #affichageFieldset {
-text-decoration: none;
-border: 0;
+  text-decoration: none;
+  border: 0;
 }
 
 thead {
-  background-color: rgb(184, 184, 184);
+  background-color: var(--cardAndButtonBackground);
   text-align: left;
-  
-
 }
-tbody{
-  background-color: rgb(224, 224, 224);
 
+tbody {
+  background-color: var(--cardAndButtonBackgroundSlightlyLighter);
 }
 
 .tableauEtudiants {
   width: 80vw;
-  border: 2px solid black;
+  border: 2px solid var(--borderColor);
 }
 
 .titreSectionCentre {
@@ -65,51 +95,46 @@ tbody{
 /* -------------------------------------------------------------------------
 Affichage des Cartes et des Listes
 ----------------------------------------------------------------------------*/
-
 /* Section des Cartes */
 .styleDesCartes {
   display: flex;
   flex-direction: row;
 }
+
 /* Section de l'intérieur des cartes */
 .styleDesCartes div {
-  background-color: rgb(213, 236, 255);
+  background-color: var(--cardAndButtonBackground);
   margin: 20px;
   width: 180px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   text-align: center;
-  border: 3px solid black;
+  border: 3px solid var(--borderColor);
   border-radius: 15px;
 }
-
 
 /* -------------------------------------------------------------------------
 Page Informations
 -------------------------------------------------------------------------*/
-
 .sousTitre > p {
-text-align: center;
+  text-align: center;
 }
 
 .informationsBlocks {
   display: flex;
   justify-content: center;
-  
-
 }
 
 /*Affichage en bloc */
 .blockText {
   padding: 5px;
-  border: 2px solid black;
+  border: 2px solid var(--borderColor);
 }
 
 .block {
   width: 40vw;
   margin: 10px;
-  
 }
 
 .informationsFooter {
@@ -124,17 +149,16 @@ text-align: center;
 
 /* -------------------------------------------------------------------------
 Page Préféences
--------------------------------------------------------------------------*/ 
-
+-------------------------------------------------------------------------*/
 /* Utilisation de L'IA pour m'aider dans cette partie. Je n'arrivait pas a centrer correctement le bloc. Je me suis emmelé les pinceaux avec le Display */
 .blockUnique {
   display: flex;
   flex-direction: column;
   justify-content: center;
   width: 60vw;
-  margin: 0 auto; 
+  margin: 0 auto;
   padding: 1rem;
-  border: 2px solid black; 
+  border: 2px solid var(--borderColor);
 }
 
 .themeSetting,
@@ -146,14 +170,11 @@ Page Préféences
   margin-bottom: 1rem; /* Espace propre entre les deux lignes */
 }
 
-#saveParameters {
-
-}
-
 /* -------------------------------------------------------------------------
 Section Bonus de Modificateurs
--------------------------------------------------------------------------*/ 
-
+-------------------------------------------------------------------------*/
 .hidden {
   display: none;
 }
+
+/*# sourceMappingURL=Mystyle.css.map */

@@ -14,27 +14,29 @@
       
     },
     {
-      "id" : 2,
+      
+      "id" : 3,
       "nom" : "ABOUDAIFANE",
       "prenom" : "Driss",
-      "ville": "INCONNU",
+      "ville": "Angers",
       "avatar" : "",
-      "anecdotes" : "INCONNU",
+      "anecdotes" : "Pratique le judo depuis 22 ans",
       "coordonnees": {
-        "latitude" : "INCONNU",
-        "longitude" : "INCONNU"
+        "latitude" : "47.4784",
+        "longitude" : "-0.5632"
       }
-    }, 
+    }
+    , 
     {
       "id" : 3,
       "nom" : "VIOLA",
       "prenom" : "Antonietta",
-      "ville": "INCONNU",
+      "ville": "Savenay",
       "avatar" : "",
-      "anecdotes" : "INCONNU",
+      "anecdotes" : "A vécu dans deux pays et travaillé dans cinq langues",
       "coordonnees": {
-        "latitude" : "INCONNU",
-        "longitude" : "INCONNU"
+        "latitude" : "47.3577",
+        "longitude" : "-1.9357"
       }
     }
   ]
