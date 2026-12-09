@@ -15,6 +15,7 @@ form.addEventListener("submit", (event) => {
 
   localStorage.setItem("siteTheme", theme);
   localStorage.setItem("displayMode", displayMode);
+  init();
 });
 
 

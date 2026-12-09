@@ -89,3 +89,5 @@ changementDAffichageBouton.addEventListener("change", (event) => {
   console.log("Changement d'affichage temporaire vers : " + displayModeTemporaire);
   selectionDisplayMode(dataFixe, displayModeTemporaire)
 });
+
+
