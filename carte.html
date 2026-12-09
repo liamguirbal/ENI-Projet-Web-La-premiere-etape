@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Promo ENI - Carte</title>
+  <link rel="stylesheet" href="css/Mystyle.css" />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="./js/carte.js"></script>
+</head>
+  <body>
+    <!-- Header partagé par toutes les pages -->
+    <header>
+      <img src="./Ressources/logo.png" alt="Logo de l'ENI" id="logoENI" />
+      <h1 id="titrePrincipal">Promo XXXXXXX</h1>
+      <nav aria-label="Menu de navigation principal" id="navMenu">
+        <div class="menuBouton">
+          <a class="boutonClasse" href="index.html" id="acceuilBouton"
+            >Accueil</a
+          >
+          <a class="boutonClasse" href="preferences.html" id="preferencesBouton"
+            >Préférences</a
+          >
+          <a class="boutonClasse" href="carte.html" id="carteBouton">Carte</a>
+          <a class="boutonClasse" href="informations.html" id="infoBouton"
+            >Informations</a
+          >
+        </div>
+      </nav>
+    </header>
+    <main>
+      <div class="titreSectionCentre">
+        <h2 class="titreSection">Carte</h2>
+      </div>
+      <article id="maplocation">
+        <div id="map"></div>
+      </article>
+    </main>
+
+    <footer class="carteFooter">
+
+          <a class="boutonClasse" href="index.html" id="informationsAcceuilBouton"
+            >Retour à la page d'acceuil</a>
+          
+        </footer>
+
+  </body>
+</html>

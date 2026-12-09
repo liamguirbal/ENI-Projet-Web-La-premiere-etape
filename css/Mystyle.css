@@ -6,7 +6,7 @@
 /*-------------------------------------------------------------------------
 Variable
 -------------------------------------------------------------------------*/
-/* Mode Jour (La description des couleurs a été généré a l'aide de L'IA. LEs couleurs viennent du Site https://coolors.co/ */
+/*  LEs couleurs viennent du Site https://coolors.co/ */
 :root {
   --backgroundColor: #F4F7FA;
   --cardAndButtonBackground: #FFFFFF;
@@ -27,10 +27,8 @@ body.dark-mode {
 }
 
 /*
+
 -------------------------------------------------------------------------
-Mixins (Les blocs Réutilisable)
--------------------------------------------------------------------------*/
-/* -------------------------------------------------------------------------
 Section Générale
 -------------------------------------------------------------------------*/
 body {
@@ -181,3 +179,31 @@ Section Bonus de Modificateurs
 }
 
 /*# sourceMappingURL=Mystyle.css.map */
+
+
+
+
+/*
+-------------------------------------------------------------------------
+Section Carte
+-------------------------------------------------------------------------
+*/
+
+#map {
+    display: flex;
+  
+  height: 500px;
+  width: 80vw;
+}
+
+#maplocation {
+  display: flex;
+  justify-content: center;
+}
+
+.carteFooter {
+    display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-top: 50px;
+}
