@@ -6,7 +6,10 @@ let dataFixe;
 
 fetch("../promoDWWM.json")
   .then((response) => response.json())
-  .then((data) => selectionDisplayMode(data))
+  .then((data) => {
+    selectionDisplayMode(data)
+  afficherInfoClassiques(data)
+  })
   .catch((err) => console.log(err));
 
 const corpsDesCartes = document.getElementById("corpsDesCartes");
@@ -51,6 +54,10 @@ function afficherListe(data) {
 
     ligne.append(profilNom, profilPrenom, profilVille, profilLien);
     corpsDeTableau.appendChild(ligne);
+    profilLienURL.addEventListener("click", () => {
+      event.preventDefault();
+      ouvrirModale(apprenant)});
+
   });
 }
 
@@ -77,11 +84,14 @@ function afficherCartes(data) {
 
     carte.append(profilNom, profilPrenom, profilVille, profilLien);
     corpsDesCartes.appendChild(carte);
+
+    profilLienURL.addEventListener("click", () => {
+      event.preventDefault();
+      ouvrirModale(apprenant)});
   });
 }
 
 //affichage Sur la page d'Acceuil : id = affichageFieldset
-
 const changementDAffichageBouton = document.getElementById("affichageFieldset");
 
 changementDAffichageBouton.addEventListener("change", (event) => {
@@ -90,4 +100,30 @@ changementDAffichageBouton.addEventListener("change", (event) => {
   selectionDisplayMode(dataFixe, displayModeTemporaire)
 });
 
+
+const modale = document.getElementById("modaleApprenant")
+const btnFermer = document.getElementById("closeModal")
+
+//Ouvrir Modale et la remplir de ce qu'il faut
+function ouvrirModale(apprenant) {
+   let image = document.getElementById("modaleImage");
+   if (apprenant.avatar === "") {
+    image.setAttribute("src", "/Ressources/avatar.png")
+   }
+   else {
+    image.setAttribute("src", apprenant.avatar);
+     image.setAttribute("id", "modaleImage");
+   }
+    
+   
+  document.getElementById("modaleNom").innerText = `${apprenant.nom}`;
+  document.getElementById("modalePrenom").innerText = `${apprenant.prenom}`;
+  document.getElementById("modaleVille").innerText = `${apprenant.ville}`;
+   document.getElementById("modaleDescription").innerText = `${apprenant.anecdotes}`;
+   modale.showModal();
+}
+
+btnFermer.addEventListener("click", () => {
+  modale.close();
+});
 

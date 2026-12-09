@@ -207,3 +207,62 @@ Section Carte
   text-align: center;
   margin-top: 50px;
 }
+
+
+/*
+------------------------------------------------------------------------
+Section Modale
+------------------------------------------------------------------------
+*/
+
+dialog {
+  background-color: var(--cardAndButtonBackground);
+  color: var(--letterColor);
+  border: 2px solid var(--borderColor);
+  border-radius: 15px;
+  padding: 20px;
+  width: 600px;
+  
+  /* Effet de Disparition Joli */
+  &::backdrop {
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(3px);
+  }
+}
+
+.modaleCadreAnecdotes {
+  border: 2px solid var(--borderColor);
+  border-radius: 15px;
+  padding-left : 10px;
+  padding-right: 10px;
+}
+
+
+/* Corresponds a la taille par défaut */
+#modaleImage {
+  
+  height: 300px;
+  width: 300px;
+  
+  object-fit: cover;
+  object-position: center; 
+  border-radius: 50%;
+}
+
+#modaleProfil {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-self: center;
+}
+
+
+#closeModalDiv {
+  display: flex;
+  justify-content: end;
+  
+}
+
+#modaleDescriptionBloc {
+  width: 45%;
+}

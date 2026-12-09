@@ -5,8 +5,8 @@
       "nom" : "GUIRBAL",
       "prenom" : "Liam",
       "ville" : "Lunéville",
-      "avatar" : "",
-      "anecdotes" : "Est écrivain depuis bientot 5 ans !",
+      "avatar" : "/Ressources/avatarLiam.jpg",
+      "anecdotes" : "Est écrivain depuis bientôt 5 ans !",
       "coordonnees": {
         "latitude" : "48.5931",
         "longitude" : "6.4981"
@@ -15,12 +15,12 @@
     },
     {
       
-      "id" : 3,
+      "id" : 2,
       "nom" : "ABOUDAIFANE",
       "prenom" : "Driss",
       "ville": "Angers",
-      "avatar" : "",
-      "anecdotes" : "Pratique le judo depuis 22 ans",
+      "avatar" : "/Ressources/avatarDriss.jpeg",
+      "anecdotes" : "Pratique le judo depuis 22 ans.",
       "coordonnees": {
         "latitude" : "47.4784",
         "longitude" : "-0.5632"
@@ -32,12 +32,21 @@
       "nom" : "VIOLA",
       "prenom" : "Antonietta",
       "ville": "Savenay",
-      "avatar" : "",
-      "anecdotes" : "A vécu dans deux pays et travaillé dans cinq langues",
+      "avatar" : "/Ressources/avatarAntonietta.jpeg",
+      "anecdotes" : "A vécu dans deux pays et travaillé dans cinq langues.",
       "coordonnees": {
         "latitude" : "47.3577",
         "longitude" : "-1.9357"
       }
     }
-  ]
+  ], 
+  "infosPromo": {
+    "nomPromo" : "DWWM 11-2026",
+    "dateDebutFormation" : "09/11/2026",
+    "dateFinFormation" : "25/06/2026",
+    "descriptionPromotion" : "Forgée de fer et de détermination, la promotion DWWM 092026 est là. Sans jamais poser genou à terre ni courber l'échine, nous marchons d'un pas sûr et calculé sur le sentier des algorithmes.",
+    "descriptionFormation" : "Le titre professionnel Développeur Web et Web Mobile (DWWM) est une formation diplômante de niveau 5 (équivalent Bac+2), reconnue par l'État et délivrée par le Ministère du Travail (inscrite au RNCP). Elle forme des profils polyvalents capables de concevoir, coder et sécuriser des sites et applications web de A à Z.",
+    "nombreApprenants" : "3"
+  }
+  
 }

@@ -4,14 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Promo ENI</title>
-    <link rel="stylesheet" href="css/Mystyle.css"/>
+    <link rel="stylesheet" href="css/Mystyle.css" />
     <script type="module" src="./js/profil.js"></script>
   </head>
   <body>
     <!-- Header partagé par toutes les pages -->
     <header>
       <img src="./Ressources/logo.png" alt="Logo de l'ENI" id="logoENI" />
-      <h1 id="titrePrincipal">Promo XXXXXXX</h1>
+      <h1 id="titrePrincipal"></h1>
       <nav aria-label="Menu de navigation principal" id="navMenu">
         <div class="menuBouton">
           <a class="boutonClasse" href="index.html" id="acceuilBouton"
@@ -46,7 +46,7 @@
         </fieldset>
       </article>
 
-<table class="tableauEtudiants">
+      <table class="tableauEtudiants">
         <thead>
           <tr>
             <th>Nom</th>
@@ -65,6 +65,28 @@
         <!--TOUTE LES INFOS ICI-->
       </div>
     </main>
+    <!-- Modale -->
+    <dialog id="modaleApprenant">
+      <div id="modaleProfil">
+        <div>
+          <img id="modaleImage" alt="Image d'avatar" />
+        </div>
+        <div id="modaleDescriptionBloc">
+          <h3 id="modaleNom"></h3>
+          <h4 id="modalePrenom"></h4>
+          <p id="modaleVille"></p>
+          <h4>Anecdote sur l'apprenant :</h4>
+          <div class="modaleCadreAnecdotes">
+            <p id="modaleDescription"></p>
+          </div>
+        </div>
+      </div>
+      <div id="closeModalDiv">
+        <button type="button" id="closeModal" class="boutonClasse">
+          Fermer
+        </button>
+      </div>
+    </dialog>
+    <!--Fin du Modale-->
   </body>
 </html>
-
