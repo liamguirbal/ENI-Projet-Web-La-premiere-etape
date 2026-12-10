@@ -2,7 +2,7 @@ import { init } from "./storage.js";
 init();
 
 //On import les données du JSON, comme dans Profil.js
-fetch("../promoDWWM.json")
+fetch("./promoDWWM.json")
   .then((response) => response.json())
   .then((data) => afficherMarkers(data))
   .catch((err) => console.log(err));

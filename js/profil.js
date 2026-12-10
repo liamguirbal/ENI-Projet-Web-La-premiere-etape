@@ -4,7 +4,7 @@ const pref = init(); //Init est un objet. Il contient theme et displayMode.
 //La valeur vide pour qu'elle existe simplement avant son utilisation.
 let dataFixe;
 
-fetch("../promoDWWM.json")
+fetch("./promoDWWM.json")
   .then((response) => response.json())
   .then((data) => {
     selectionDisplayMode(data)

@@ -29,7 +29,7 @@ export function init() {
 }
 //Affichage des infos communes.
 export function afficherInfoClassiques() {
-  fetch("../promoDWWM.json")
+  fetch("./promoDWWM.json")
     .then((res) => res.json())
     .then((data) => {
       const titre = document.getElementById("titrePrincipal");
