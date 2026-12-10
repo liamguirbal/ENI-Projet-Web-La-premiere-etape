@@ -8,7 +8,7 @@ fetch("../promoDWWM.json")
   .then((response) => response.json())
   .then((data) => {
     selectionDisplayMode(data)
-  afficherInfoClassiques(data)
+  ù
   })
   .catch((err) => console.log(err));
 

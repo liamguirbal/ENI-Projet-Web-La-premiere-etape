@@ -26,11 +26,10 @@ export function init() {
     theme: savedTheme,
     displayMode: savedDisplayMode,
   };
-  
 }
 //Affichage des infos communes.
 export function afficherInfoClassiques() {
-fetch("../promoDWWM.json")
+  fetch("../promoDWWM.json")
     .then((res) => res.json())
     .then((data) => {
       const titre = document.getElementById("titrePrincipal");
@@ -40,13 +39,19 @@ fetch("../promoDWWM.json")
       const sousTitre = document.getElementById("debutEtFinDeFormation");
       if (sousTitre) {
         sousTitre.innerHTML = `Formation du <strong>${data.infosPromo.dateDebutFormation}</strong> au
-          <strong>${data.infosPromo.dateFinFormation}</strong>`
+          <strong>${data.infosPromo.dateFinFormation}</strong>`;
       }
       const nbApprenants = document.getElementById("nbApprenants");
-      nbApprenants.innerHTML = `Nombre d'apprenants : <strong>${data.infosPromo.nombreApprenants}</strong>`
+      if (nbApprenants) {
+        nbApprenants.innerHTML = `Nombre d'apprenants : <strong>${data.infosPromo.nombreApprenants}</strong>`;
+      }
 
-      const descriptionFormation = document.getElementById("descriptionFormation");
-      descriptionFormation.innerHTML = `${data.infosPromo.descriptionPromotion}</br></br>${data.infosPromo.descriptionFormation}`
+      const descriptionFormation = document.getElementById(
+        "descriptionFormation",
+      );
+      if (descriptionFormation) {
+        descriptionFormation.innerHTML = `${data.infosPromo.descriptionPromotion}<br><br>${data.infosPromo.descriptionFormation}`;
+      }
     })
     .catch((err) => console.log(err));
 }

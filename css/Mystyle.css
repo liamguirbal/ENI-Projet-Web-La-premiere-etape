@@ -6,8 +6,9 @@
 /*-------------------------------------------------------------------------
 Variable
 -------------------------------------------------------------------------*/
-/*  LEs couleurs viennent du Site https://coolors.co/ */
+
 :root {
+  /*  LEs couleurs viennent du Site https://coolors.co/ */
   --backgroundColor: #F4F7FA;
   --cardAndButtonBackground: #FFFFFF;
   --cardAndButtonBackgroundSlightlyLighter: #E3EEF8;
@@ -25,6 +26,8 @@ body.dark-mode {
   --borderColor: #3A506B;
   --accentColor: #38BDF8;
 }
+
+
 
 /*
 
@@ -47,6 +50,27 @@ header {
   align-items: center;
 }
 
+@media screen and (max-width: 768px) {
+ header {
+  display: flex;
+  flex-direction: column;
+ } 
+ #navMenu {
+margin-bottom: 25px;
+ }
+
+}
+@media screen and (min-width: 769px) and (max-width: 1200px) {
+header {
+  display: flex;
+  flex-direction: column;
+}
+#navMenu {
+  margin-bottom: 25px;
+}
+}
+
+
 .boutonClasse {
   padding: 5px;
   margin: 5px;
@@ -57,9 +81,11 @@ header {
   text-decoration: none;
 }
 
+
+
+
 .menuBouton {
-  max-width: 35vw;
-  min-width: 20vw;
+
   display: flex;
   justify-content: space-between;
 }
@@ -68,6 +94,16 @@ header {
   display: flex;
   justify-content: space-between;
 }
+@media screen and (max-width: 768px) {
+ .titleAndSettings {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ } 
+}
+
+
+
 
 #affichageFieldset {
   text-decoration: none;
@@ -87,11 +123,20 @@ tbody {
   width: 80vw;
   border: 2px solid var(--borderColor);
 }
-
+@media screen and (max-width: 768px) {
+  .tableauEtudiants {
+width: 95vw;
+  }
+  #cadreTableau {
+    display: flex;
+    justify-content: center;
+  }
+}
 .titreSectionCentre {
   text-align: center;
   margin-top: 70px;
 }
+
 
 /* -------------------------------------------------------------------------
 Affichage des Cartes et des Listes
@@ -100,13 +145,14 @@ Affichage des Cartes et des Listes
 .styleDesCartes {
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
 }
 
 /* Section de l'intérieur des cartes */
 .styleDesCartes div {
   background-color: var(--cardAndButtonBackground);
   margin: 20px;
-  width: 180px;
+  width: 22vw;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -115,17 +161,63 @@ Affichage des Cartes et des Listes
   border-radius: 15px;
 }
 
+@media screen and (max-width: 768px) {
+  .styleDesCartes {
+    display: flex;
+    flex-direction: column;
+  
+  }
+  .styleDesCartes div {
+    width: 95vw;
+    margin: 10px;
+    margin: 5px;
+  }
+  #cadreCartes {
+    display: flex;
+    justify-content: center;
+  }
+}
+@media screen and (min-width: 769px) and (max-width: 1200px) {
+  .styleDesCartes {
+    display: flex;
+    flex-direction: row;
+  
+  }
+  .styleDesCartes div {
+    width: 45vw;
+    margin: 10px;
+    margin: 5px;
+  }
+  #cadreCartes {
+    display: flex;
+    justify-content: center;
+  }
+}
 /* -------------------------------------------------------------------------
 Page Informations
 -------------------------------------------------------------------------*/
 .sousTitre > p {
   text-align: center;
 }
-
+.block {
+  width: 40vw;
+  margin: 10px;
+}
 .informationsBlocks {
   display: flex;
   justify-content: center;
 }
+@media screen and (max-width: 768px) {
+.informationsBlocks {
+  flex-direction: column;
+}
+
+.block {
+  width: 90vw;
+}
+}
+
+
 
 /*Affichage en bloc */
 .blockText {
@@ -133,20 +225,34 @@ Page Informations
   border: 2px solid var(--borderColor);
 }
 
-.block {
-  width: 40vw;
-  margin: 10px;
+#saveParameters {
+  width: 200px;
 }
-
+#informationsAcceuilBouton {
+  width: 200px;
+}
 .informationsFooter {
   display: flex;
   justify-content: center;
   text-align: center;
 }
-
-#informationsAcceuilBouton {
-  width: 200px;
+@media screen and (max-width: 768px) {
+.informationsFooter {
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  
 }
+#saveParameters {
+  width: 80vw;
+  height: 50px;
+}
+#informationsAcceuilBouton {
+  width: 80vw;
+
+}
+}
+
 
 /* -------------------------------------------------------------------------
 Page Préféences
@@ -161,7 +267,20 @@ Page Préféences
   padding: 1rem;
   border: 2px solid var(--borderColor);
 }
+@media screen and (max-width: 768px) {
+.blockUnique {
+  flex-direction: column;
+  width: 80vw;
+}
+}
 
+@media screen and (min-width: 769px) and (max-width: 1200px) {
+  .blockUnique {
+  width: 70vw;
+  
+}
+
+}
 .themeSetting,
 #displaySettingsInParameters {
   display: flex;
@@ -178,7 +297,6 @@ Section Bonus de Modificateurs
   display: none;
 }
 
-/*# sourceMappingURL=Mystyle.css.map */
 
 
 
@@ -193,7 +311,7 @@ Section Carte
     display: flex;
   
   height: 500px;
-  width: 80vw;
+  width: 70vw;
 }
 
 #maplocation {
@@ -208,7 +326,18 @@ Section Carte
   margin-top: 50px;
 }
 
+@media screen and (max-width: 768px) {
+#map {
 
+  width: 90vw;
+}
+}
+@media screen and (min-width: 769px) and (max-width: 1200px) {
+    #map {
+
+  width: 70vw;
+    }
+}
 /*
 ------------------------------------------------------------------------
 Section Modale
