@@ -8,7 +8,7 @@ fetch("../promoDWWM.json")
   .then((response) => response.json())
   .then((data) => {
     selectionDisplayMode(data)
-  ù
+  
   })
   .catch((err) => console.log(err));
 
@@ -108,7 +108,7 @@ const btnFermer = document.getElementById("closeModal")
 function ouvrirModale(apprenant) {
    let image = document.getElementById("modaleImage");
    if (apprenant.avatar === "") {
-    image.setAttribute("src", "/Ressources/avatar.png")
+    image.setAttribute("src", "./Ressources/avatar.png")
    }
    else {
     image.setAttribute("src", apprenant.avatar);

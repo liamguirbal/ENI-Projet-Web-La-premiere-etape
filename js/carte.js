@@ -20,10 +20,11 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
 function afficherMarkers(data) {
 //On fait un forEach pour faire les Markers
 data.apprenants.forEach((apprenant) => {
+  if (apprenant.coordonnees?.latitude && apprenant.coordonnees?.longitude) {
   L.marker([apprenant.coordonnees.latitude, apprenant.coordonnees.longitude])
   .addTo(map)
   .bindPopup(`${apprenant.prenom} habite à ${apprenant.ville} !`)
-  });
+  }});
 
 }
 
