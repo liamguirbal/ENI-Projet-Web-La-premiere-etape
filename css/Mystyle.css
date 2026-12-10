@@ -276,14 +276,14 @@ Section Carte
 
 #map {
   display: flex;
-
+  
   height: 500px;
   width: 70vw;
 }
 
 #maplocation {
   display: flex;
-  
+    justify-content: center;
 }
 
 .carteFooter {
