@@ -9,25 +9,23 @@ Variable
 
 :root {
   /*  LEs couleurs viennent du Site https://coolors.co/ */
-  --backgroundColor: #F4F7FA;
-  --cardAndButtonBackground: #FFFFFF;
-  --cardAndButtonBackgroundSlightlyLighter: #E3EEF8;
-  --letterColor: #14243E;
-  --borderColor: #C5D3E0;
-  --accentColor: #00A8B5;
+  --backgroundColor: #f4f7fa;
+  --cardAndButtonBackground: #ffffff;
+  --cardAndButtonBackgroundSlightlyLighter: #e3eef8;
+  --letterColor: #14243e;
+  --borderColor: #c5d3e0;
+  --accentColor: #00a8b5;
 }
 
 /* Mode Nuit  */
 body.dark-mode {
-  --backgroundColor: #0B132B;
-  --cardAndButtonBackground: #1C2541;
-  --cardAndButtonBackgroundSlightlyLighter: #2B3A67;
-  --letterColor: #E6EDF3;
-  --borderColor: #3A506B;
-  --accentColor: #38BDF8;
+  --backgroundColor: #0b132b;
+  --cardAndButtonBackground: #1c2541;
+  --cardAndButtonBackgroundSlightlyLighter: #2b3a67;
+  --letterColor: #e6edf3;
+  --borderColor: #3a506b;
+  --accentColor: #38bdf8;
 }
-
-
 
 /*
 
@@ -50,24 +48,14 @@ header {
   align-items: center;
 }
 
-@media screen and (max-width: 768px) {
- header {
-  display: flex;
-  flex-direction: column;
- } 
- #navMenu {
-margin-bottom: 25px;
- }
-
-}
-@media screen and (min-width: 769px) and (max-width: 1200px) {
-header {
-  display: flex;
-  flex-direction: column;
-}
-#navMenu {
-  margin-bottom: 25px;
-}
+@media screen and (max-width: 1200px) {
+  header {
+    display: flex;
+    flex-direction: column;
+  }
+  #navMenu {
+    margin-bottom: 25px;
+  }
 }
 
 
@@ -81,13 +69,10 @@ header {
   text-decoration: none;
 }
 
-
-
-
 .menuBouton {
-
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap; justify-content: center
 }
 
 .titleAndSettings {
@@ -95,15 +80,12 @@ header {
   justify-content: space-between;
 }
 @media screen and (max-width: 768px) {
- .titleAndSettings {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
- } 
+  .titleAndSettings {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
 }
-
-
-
 
 #affichageFieldset {
   text-decoration: none;
@@ -125,7 +107,7 @@ tbody {
 }
 @media screen and (max-width: 768px) {
   .tableauEtudiants {
-width: 95vw;
+    width: 95vw;
   }
   #cadreTableau {
     display: flex;
@@ -136,7 +118,6 @@ width: 95vw;
   text-align: center;
   margin-top: 70px;
 }
-
 
 /* -------------------------------------------------------------------------
 Affichage des Cartes et des Listes
@@ -165,11 +146,9 @@ Affichage des Cartes et des Listes
   .styleDesCartes {
     display: flex;
     flex-direction: column;
-  
   }
   .styleDesCartes div {
     width: 95vw;
-    margin: 10px;
     margin: 5px;
   }
   #cadreCartes {
@@ -181,7 +160,6 @@ Affichage des Cartes et des Listes
   .styleDesCartes {
     display: flex;
     flex-direction: row;
-  
   }
   .styleDesCartes div {
     width: 45vw;
@@ -208,16 +186,14 @@ Page Informations
   justify-content: center;
 }
 @media screen and (max-width: 768px) {
-.informationsBlocks {
-  flex-direction: column;
-}
+  .informationsBlocks {
+    flex-direction: column;
+  }
 
-.block {
-  width: 90vw;
+  .block {
+    width: 90vw;
+  }
 }
-}
-
-
 
 /*Affichage en bloc */
 .blockText {
@@ -237,22 +213,19 @@ Page Informations
   text-align: center;
 }
 @media screen and (max-width: 768px) {
-.informationsFooter {
-  flex-direction: column;
-  align-items: center;
-  margin-top: 20px;
-  
+  .informationsFooter {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+  }
+  #saveParameters {
+    width: 80vw;
+    height: 50px;
+  }
+  #informationsAcceuilBouton {
+    width: 80vw;
+  }
 }
-#saveParameters {
-  width: 80vw;
-  height: 50px;
-}
-#informationsAcceuilBouton {
-  width: 80vw;
-
-}
-}
-
 
 /* -------------------------------------------------------------------------
 Page Préféences
@@ -268,18 +241,16 @@ Page Préféences
   border: 2px solid var(--borderColor);
 }
 @media screen and (max-width: 768px) {
-.blockUnique {
-  flex-direction: column;
-  width: 80vw;
-}
+  .blockUnique {
+    flex-direction: column;
+    width: 80vw;
+  }
 }
 
 @media screen and (min-width: 769px) and (max-width: 1200px) {
   .blockUnique {
-  width: 70vw;
-  
-}
-
+    width: 70vw;
+  }
 }
 .themeSetting,
 #displaySettingsInParameters {
@@ -297,10 +268,6 @@ Section Bonus de Modificateurs
   display: none;
 }
 
-
-
-
-
 /*
 -------------------------------------------------------------------------
 Section Carte
@@ -308,35 +275,33 @@ Section Carte
 */
 
 #map {
-    display: flex;
-  
+  display: flex;
+
   height: 500px;
   width: 70vw;
 }
 
 #maplocation {
   display: flex;
-  justify-content: center;
+  
 }
 
 .carteFooter {
-    display: flex;
+  display: flex;
   justify-content: center;
   text-align: center;
   margin-top: 50px;
 }
 
 @media screen and (max-width: 768px) {
-#map {
-
-  width: 90vw;
-}
+  #map {
+    width: 90vw;
+  }
 }
 @media screen and (min-width: 769px) and (max-width: 1200px) {
-    #map {
-
-  width: 70vw;
-    }
+  #map {
+    width: 80vw;
+  }
 }
 /*
 ------------------------------------------------------------------------
@@ -351,7 +316,7 @@ dialog {
   border-radius: 15px;
   padding: 20px;
   width: 600px;
-  
+
   /* Effet de Disparition Joli */
   &::backdrop {
     background-color: rgba(0, 0, 0, 0.6);
@@ -362,19 +327,17 @@ dialog {
 .modaleCadreAnecdotes {
   border: 2px solid var(--borderColor);
   border-radius: 15px;
-  padding-left : 10px;
+  padding-left: 10px;
   padding-right: 10px;
 }
 
-
 /* Corresponds a la taille par défaut */
 #modaleImage {
-  
   height: 300px;
   width: 300px;
-  
+
   object-fit: cover;
-  object-position: center; 
+  object-position: center;
   border-radius: 50%;
 }
 
@@ -385,13 +348,39 @@ dialog {
   align-self: center;
 }
 
-
 #closeModalDiv {
   display: flex;
   justify-content: end;
-  
 }
 
 #modaleDescriptionBloc {
   width: 45%;
+}
+/* Utilisation de L'AI pour correctement adapter le Modal*/
+@media screen and (max-width: 768px) {
+  dialog {
+    width: 90vw;
+    padding: 15px;
+  }
+
+  #modaleProfil {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  #modaleImage {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 15px;
+  }
+
+  #modaleDescriptionBloc {
+    width: 100%;
+  }
+
+  #closeModalDiv {
+    justify-content: center;
+    margin-top: 15px;
+  }
 }
