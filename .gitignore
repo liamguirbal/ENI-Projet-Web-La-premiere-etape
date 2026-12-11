@@ -1,0 +1,14 @@
+#IDE
+.vscode/
+.idea/
+
+# Fichiers système 
+Thumbs.db
+Desktop.ini
+.DS_Store
+node_modules/
+*~
+
+# Fichiers temporaires
+*.log
+*.map
